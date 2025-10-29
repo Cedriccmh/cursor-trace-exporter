@@ -24,6 +24,10 @@ cursor-trace-exporter/
     └── example_clangd_config_session.json          # 示例会话
 ```
 
+
+https://github.com/user-attachments/assets/ef4858a7-09b4-4b69-ae53-8bf12482c1c6
+
+
 ### 🚀 快速开始
 
 #### 1. 查看所有可用会话（不导出）
@@ -127,6 +131,9 @@ cursor-trace-exporter/
 └── examples/                              # Export examples
     └── example_clangd_config_session.json          # Example session
 ```
+
+https://github.com/user-attachments/assets/ef4858a7-09b4-4b69-ae53-8bf12482c1c6
+
 
 ### 🚀 Quick Start
 
