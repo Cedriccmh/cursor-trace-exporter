@@ -1,0 +1,5 @@
+# Add directories or file patterns to ignore during indexing (e.g. foo/ or *.csv)
+
+# explicitly add all json files back
+!cursor_trace_*.json
+!cursor_composers_list_*.txt
